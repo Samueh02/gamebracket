@@ -1,0 +1,66 @@
+/* ---- Bracket Tree ---- */
+.bracket-tree {
+  overflow: hidden;
+}
+
+.bracket-tree__scroll {
+  overflow-x: auto;
+  padding: 20px 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bracket-tree__rounds {
+  display: flex;
+  gap: 40px;
+  min-width: fit-content;
+  align-items: stretch;
+}
+
+.bracket-tree__round {
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+
+.bracket-tree__round-title {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  padding: 6px 16px;
+  background: rgba(108, 92, 231, 0.08);
+  border-radius: var(--radius-sm);
+}
+
+.bracket-tree__matches {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: space-around;
+  flex: 1;
+}
+
+/* League Layout */
+.bracket-league {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.bracket-league__round-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.bracket-league__matches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}

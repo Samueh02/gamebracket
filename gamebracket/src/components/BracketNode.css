@@ -1,0 +1,104 @@
+/* ---- Bracket Node (Match Card) ---- */
+.match-node {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  min-width: 200px;
+  transition: all var(--transition-normal);
+}
+
+.match-node.editable {
+  cursor: pointer;
+}
+.match-node.editable:hover {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 20px var(--accent-primary-glow);
+  transform: translateY(-2px);
+}
+
+.match-node.completed {
+  border-color: rgba(0, 184, 148, 0.2);
+}
+
+.match-node__player {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+}
+
+.match-node__player.winner {
+  background: rgba(0, 184, 148, 0.1);
+}
+
+.match-node__player.bye {
+  opacity: 0.3;
+}
+
+.match-node__name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 130px;
+}
+
+.match-node__player.winner .match-node__name {
+  color: var(--accent-success);
+}
+
+.match-node__score {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text-secondary);
+  min-width: 24px;
+  text-align: center;
+}
+
+.match-node__player.winner .match-node__score {
+  color: var(--accent-success);
+}
+
+.match-node__vs {
+  text-align: center;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 2px 0;
+}
+
+.match-node__mvp {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--accent-warning);
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border-color);
+}
+
+.match-node__rules-count {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--accent-secondary);
+  margin-top: 4px;
+}
+
+.match-node__edit-hint {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.match-node.editable:hover .match-node__edit-hint {
+  opacity: 1;
+}

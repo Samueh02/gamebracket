@@ -1,0 +1,141 @@
+/* ---- Ranking Table ---- */
+.ranking-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Empty */
+.ranking-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+
+.ranking-empty__icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* Podium */
+.podium {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  padding: 20px;
+}
+
+.podium__place {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.podium__medal {
+  font-size: 2rem;
+}
+
+.podium__name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.podium__points {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-secondary);
+}
+
+.podium__bar {
+  width: 80px;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-bottom: none;
+}
+
+.podium__place--1 .podium__bar {
+  height: 100px;
+  background: linear-gradient(180deg, rgba(108, 92, 231, 0.2), var(--bg-card));
+  border-color: var(--accent-primary);
+}
+
+.podium__place--2 .podium__bar {
+  height: 70px;
+}
+
+.podium__place--3 .podium__bar {
+  height: 50px;
+}
+
+/* Table */
+.ranking-table-wrapper {
+  overflow-x: auto;
+}
+
+.ranking-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ranking-table th {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.ranking-table td {
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.ranking-table tbody tr {
+  transition: background var(--transition-fast);
+}
+
+.ranking-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.ranking-table__pos {
+  font-weight: 700;
+  color: var(--text-muted);
+  width: 40px;
+}
+
+.ranking-table tbody tr.top-1 .ranking-table__pos {
+  color: var(--accent-warning);
+}
+
+.ranking-table tbody tr.top-2 .ranking-table__pos {
+  color: var(--text-secondary);
+}
+
+.ranking-table tbody tr.top-3 .ranking-table__pos {
+  color: #cd7f32;
+}
+
+.ranking-table__name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ranking-table__pts {
+  font-weight: 800;
+  color: var(--accent-primary);
+}
